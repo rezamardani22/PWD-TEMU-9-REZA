@@ -1,13 +1,117 @@
-/* External CSS (style.css) */
+/* style.css */
 
+/* --- Variabel Warna --- */
+:root {
+    --primary-color: #003366; /* Biru Tua Elegant */
+    --secondary-color: #C0C0C0; /* Abu-abu Perak */
+    --accent-color: #FFD700; /* Emas */
+    --background-light: #f4f7f6;
+    --text-dark: #333333;
+}
+
+/* --- Body dan Container Utama --- */
 body {
-    margin-top: 20px;
+    font-family: 'Poppins', sans-serif; /* Ubah ke font modern, pastikan diimpor jika tidak standar */
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
 }
 
 .container {
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 700px; /* Batasi lebar agar mudah dibaca */
+    margin: 40px auto;
+    padding: 30px 40px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Shadow yang lebih dalam dan lembut */
+    border-top: 5px solid var(--primary-color);
 }
 
+/* --- Judul dan Subjudul --- */
+h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2em;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+}
+
+h3 {
+    text-align: left;
+    color: var(--primary-color);
+    font-size: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    background-color: #eaf1f7;
+    padding: 8px 15px;
+    border-left: 5px solid var(--accent-color);
+}
+
+/* --- Foto Profil --- */
+img {
+    width: 180px; /* Ukuran sedikit diperbesar */
+    height: 180px;
+    object-fit: cover; /* Pastikan gambar terlihat baik */
+    display: block;
+    margin: 0 auto 30px auto;
+    border-radius: 50%; /* Bentuk lingkaran */
+    border: 5px solid var(--accent-color);
+    padding: 3px;
+    transition: transform 0.3s ease-in-out;
+}
+
+img:hover {
+    transform: scale(1.05); /* Efek saat kursor diarahkan */
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+}
+
+/* --- Detail Biodata (Paragraph) --- */
+p {
+    margin: 8px 0;
+    padding-left: 10px;
+}
+
+p b {
+    color: var(--primary-color);
+    display: inline-block;
+    min-width: 150px; /* Meratakan teks */
+}
+
+/* --- Daftar (List) Pendidikan dan Hobi --- */
 ul {
-    line-height: 1.8;
+    list-style: none; /* Hilangkan bullet default */
+    padding-left: 0;
+}
+
+ul li {
+    background: var(--secondary-color);
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+    border-left: 4px solid var(--primary-color);
+}
+
+ul li:hover {
+    background-color: #c9d5e1; /* Efek hover yang lembut */
+    color: #000;
+}
+
+/* --- Penyesuaian Media Query untuk Mobile --- */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    p b {
+        min-width: 100px;
+    }
 }
