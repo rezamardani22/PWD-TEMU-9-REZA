@@ -1,0 +1,13 @@
+/* External CSS (style.css) */
+
+body {
+    margin-top: 20px;
+}
+
+.container {
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+ul {
+    line-height: 1.8;
+}
